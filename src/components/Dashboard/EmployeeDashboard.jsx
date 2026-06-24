@@ -1,6 +1,6 @@
 import Header from "../Other/Header";
 import TaskListNumbers from "../Other/TaskListNumbers";
-import TaskList from "../TaskList/TaskList";
+import TaskList from "../Other/TaskList";
 
 const EmployeeDashboard = ({ setUserRole, data }) => {
   return (

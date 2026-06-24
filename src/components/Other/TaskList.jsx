@@ -1,4 +1,4 @@
-import TaskCard from "../TaskList/TaskCard";
+import TaskCard from "./TaskCard";
 
 const TaskList = ({ data }) => {
   return (
